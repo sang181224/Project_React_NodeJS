@@ -1,0 +1,78 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "./src/generated/client"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         Int       @id @default(autoincrement())
+  name       String
+  email      String
+  password   String
+  phone      String?
+  address    String?
+  id_country Int
+  avatar     String?
+  level      Int       @default(1)
+  country    Country   @relation(fields: [id_country], references: [id])
+  comment    Comment[]
+}
+
+model Blog {
+  id          Int       @id @default(autoincrement())
+  title       String
+  image       String
+  description String?
+  content     String?
+  comment     Comment[]
+}
+
+model Country {
+  id   Int    @id @default(autoincrement())
+  name String
+  user User[]
+}
+
+model Comment {
+  id         Int    @id @default(autoincrement())
+  id_blog    Int
+  id_user    Int
+  name_user  String
+  level      Int
+  comment    String
+  image_user String
+  blog       Blog   @relation(fields: [id_blog], references: [id])
+  user       User   @relation(fields: [id_user], references: [id])
+}
+
+model Category {
+  id      Int       @id @default(autoincrement())
+  name    String
+  product Product[]
+}
+
+model Brand {
+  id      Int       @id @default(autoincrement())
+  name    String
+  product Product[]
+}
+
+model Product {
+  id          Int      @id @default(autoincrement())
+  id_user     Int
+  name        String
+  price       Float
+  id_category Int
+  id_brand    Int
+  status      Int      @default(0)
+  sale        Int?     @default(0)
+  company     String
+  image       String
+  detail      String
+  category    Category @relation(fields: [id_category], references: [id])
+  brand       Brand    @relation(fields: [id_brand], references: [id])
+}
