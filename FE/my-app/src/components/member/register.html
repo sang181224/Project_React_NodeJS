@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form encType="multipart/form-data" onSubmit={handleSubmit}>
+        <input type="text" placeholder="Name" name="name" onChange={handleUserInput} />
+        <br>
+        <input type="email" placeholder="Email Address" name="email" onChange={handleUserInput} />
+        <br>
+        <input type="password" placeholder="Password" name="password" onChange={handleUserInput} />
+        <br>
+        <input type="phone" placeholder="Phone" name="phone" onChange={handleUserInput} />
+        <br>
+        <input type="text" placeholder="Address" name="address" onChange={handleUserInput} />
+        <br>
+        <input type="file" placeholder="Avatar" name="avatar" onChange={handleFileInput} />
+        <br>
+        <input type="text" placeholder="Level" name="level" onChange={handleUserInput} />
+        <br>
+        <button type="submit" className="btn btn-default">Signup</button>
+    </form>
+</body>
+
+</html>

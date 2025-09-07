@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 800px;
+            margin: 30px auto;
+            /* background: #f0f0f0; */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-image {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .blog-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin: 10px 0;
+            color: #333;
+        }
+
+        .blog-description {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .blog-content {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .comments {
+            margin-top: 30px;
+        }
+
+        .comment {
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            display: flex;
+            gap: 10px
+        }
+        .comment img{
+            width: 130px;
+            height: 100px;
+        }
+        .comment strong {
+            color: #333;
+        }
+        .comment-second {
+            margin-left: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="https://via.placeholder.com/800x400" alt="Blog image" class="blog-image">
+        <h1 class="blog-title">Tiêu đề bài viết</h1>
+        <p class="blog-description">Mô tả ngắn gọn về bài viết, hiển thị như summary.</p>
+        <div class="blog-content">
+            <p>Nội dung chính của bài viết được hiển thị ở đây. Có thể dài hoặc ngắn tùy bài viết.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet facilisis urna.</p>
+        </div>
+
+        <div class="comments">
+            <h2>3 RESPONSES</h2>
+            <div class="comment">
+                <img src="images/blog/man-two.jpg" alt="">
+                <div>
+                    <strong>name</strong>
+                    <p>Nội dung comment Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, nisi.</p>
+                </div>
+            </div>
+            <div class="comment comment-second">
+                <img src="images/blog/man-two.jpg" alt="">
+                <div>
+                    <strong>name</strong>
+                    <p>Nội dung comment Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, nisi.</p>
+                </div>
+            </div><div class="comment">
+                <img src="images/blog/man-two.jpg" alt="">
+                <div>
+                    <strong>name</strong>
+                    <p>Nội dung comment Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, nisi.</p>
+                </div>
+            </div><div class="comment comment-second">
+                <img src="images/blog/man-two.jpg" alt="">
+                <div>
+                    <strong>name</strong>
+                    <p>Nội dung comment Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, nisi.</p>
+                </div>
+            </div><div class="comment comment-second">
+                <img src="images/blog/man-two.jpg" alt="">
+                <div>
+                    <strong>name</strong>
+                    <p>Nội dung comment Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, nisi.</p>
+                </div>
+            </div>  
+        </div>
+    </div>
+</body>
+
+</html>
